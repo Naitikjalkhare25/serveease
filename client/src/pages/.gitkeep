@@ -1,0 +1,3 @@
+// See full content in repo — pages/Home.jsx (landing page with hero, search, categories, providers, how-it-works, testimonials)
+// Full source committed in previous batch
+export { default } from './Home.jsx';
